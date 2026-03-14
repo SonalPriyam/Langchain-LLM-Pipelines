@@ -1,0 +1,8 @@
+ipykernel
+python-dotenv
+langchain
+langchain_groq
+langchain_core
+langchain_community
+transformers
+tiktoken
